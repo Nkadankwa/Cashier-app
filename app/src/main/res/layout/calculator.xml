@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/A">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/B">
+
+        <EditText
+            android:clickable="false"
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:height="180dp"
+            android:textAlignment="textEnd" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/C"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/B">
+
+        <TextView
+            android:id="@+id/textView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:layout_marginRight="10dp"
+            android:height="80dp"
+            android:textAlignment="textEnd" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/D"
+        android:layout_width="match_parent"
+        android:layout_height="458dp"
+        android:layout_marginTop="10dp"
+        android:layout_below="@+id/C">
+
+        <Button
+            android:id="@+id/clearbutton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="C"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="110dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="del"
+            android:textColor="@color/black"
+            android:textSize="25dp" />
+
+        <Button
+            android:id="@+id/percent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="210dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="%"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/divide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="310dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="➗"
+            android:textColor="@color/black"
+            android:textSize="30dp" />
+
+        <Button
+            android:id="@+id/multiply"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="310dp"
+            android:layout_marginTop="80dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="*"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/add"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="310dp"
+            android:layout_marginTop="160dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="+"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/subtract"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="310dp"
+            android:layout_marginTop="240dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="-"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/equals"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="310dp"
+            android:layout_marginTop="320dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_200"
+            android:text="="
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/period"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="210dp"
+            android:layout_marginTop="320dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="."
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/zero"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="320dp"
+            android:width="188dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="0"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/one"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="240dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="1"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/two"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="110dp"
+            android:layout_marginTop="240dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="2"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/three"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="210dp"
+            android:layout_marginTop="240dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="3"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/four"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="160dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="4"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/five"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="110dp"
+            android:layout_marginTop="160dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="5"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/six"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="210dp"
+
+            android:layout_marginTop="160dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="6"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/seven"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+
+            android:layout_marginTop="80dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="7"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/eight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="110dp"
+            android:layout_marginTop="80dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:text="8"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+        <Button
+            android:id="@+id/nine"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="210dp"
+            android:layout_marginTop="80dp"
+            android:height="80dp"
+            android:backgroundTint="@color/teal_700"
+            android:radius="18mm"
+            android:text="9"
+            android:textColor="@color/black"
+            android:textSize="48dp" />
+
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

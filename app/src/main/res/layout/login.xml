@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/A"
+    >
+
+    <RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+        android:id="@+id/B">
+
+        <ImageView
+            android:id="@+id/gifImageView"
+            android:layout_width="230dp"
+            android:layout_height="170dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="100dp"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginEnd="40dp"
+            android:layout_marginRight="40dp"
+            android:maxHeight="600sp"
+            android:minHeight="150sp">
+
+        </ImageView>
+
+        <TextView
+            android:layout_below="@+id/gifImageView"
+            android:id="@+id/text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:fontFamily="serif-monospace"
+            android:textSize="56sp"
+            android:gravity="center_horizontal"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/C"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/B">
+
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="wrap_content"
+            android:text="Email"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="textEmailAddress"
+            android:layout_marginTop="20sp"
+            android:layout_marginLeft="60dp"
+
+            />
+
+        <EditText
+            android:layout_below="@+id/email"
+            android:id="@+id/editTextTextPassword5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="60dp"
+            android:layout_marginTop="20dp"
+            android:ems="10"
+            android:inputType="textPassword"
+            android:text="Password" />
+
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/D"
+        android:layout_below="@id/C"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/btn_login"
+            android:text="login"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="100sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+        </Button>
+        <Button
+
+            android:id="@+id/btn_Sign_up"
+            android:text="Sign up"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="250sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+        </Button>
+
+        <Button
+            android:id="@+id/btn_guest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="140sp"
+            android:layout_marginTop="80dp"
+            android:text="Login as guest">
+
+        </Button>
+
+
+
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_below="@+id/D"
+        android:id="@+id/F"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    </RelativeLayout>
+
+
+</RelativeLayout>
