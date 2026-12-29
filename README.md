@@ -1,15 +1,12 @@
-## Overview
+# Cashier-app
 
-This is an **Android (Kotlin) app** with three main parts:
+This Kotlin Android demo combines a cashier screen, a product database exercise and a calculator.
 
-- **POS / Cashier module** (refactored from a “Casher-System”): cashier login + cash page (scan/add items, totals, payment/change, and bill/receipt printing).
-- **Database module** (basic student CRUD demo): a simple screen to insert/search/view/delete products in SQLite.
-- **Calculator module**: a basic calculator screen.
+The cashier screen lets a user add products, calculate a total and determine change from the amount tendered. The database exercise inserts, searches, lists and deletes products in SQLite.
 
-Navigation flow:
+## Local sign-in
 
-- `MainActivity` (launcher) → **Guest** button → `ButtonPageActivity`
-- `ButtonPageActivity` → open **Calculator**, **POS**, or **Database**
+The app initializes demo records from `app/src/main/assets/billingsystem_sqlite.sql`. Use a disposable emulator with fictional data. The seeded login is intended for demonstration only.
 
 ## How the database works
 
@@ -24,21 +21,6 @@ On first run, `DBHelper` executes that SQL script and creates:
 The database file name is:
 
 - `billing_system.db` (created by `app/src/main/java/com/example/pos/Casher/utils/DBHelper.kt`)
-
-## POS login (default users)
-
-The POS cashier login checks `db_casher`:
-
-- SQL query: `SELECT * FROM db_casher WHERE Casher_Code = ? AND Casher_PWD = ?`
-
-Default seeded users (from `app/src/main/assets/billingsystem_sqlite.sql`):
-
-- **Username**: `100001` / **Password**: `12345`
-- **Username**: `100002` / **Password**: `123`
-
-To change them, edit the `INSERT INTO db_casher ...` values in:
-
-- `app/src/main/assets/billingsystem_sqlite.sql`
 
 ## Building & running
 
@@ -62,6 +44,33 @@ On Windows PowerShell:
 .\gradlew.bat assembleDebug
 ```
 
-## Notes / permissions
+## Device requirements
 
-- The app requests storage-related permissions for saving/printing output from the POS flow (see `MainActivity` and `CashPageActivity`).
+The project compiles against Android SDK 34 and supports devices from API 24. The manifest declares broad storage access for the receipt workflow. Review permissions before testing on a personal device.
+
+## Trying the three screens
+
+**Checkout.** Use a product code from the local demo catalog. Look up the item, add a quantity and compare the total with the listed unit price. Enter an amount tendered and check the change before printing. For example, two items at 4.50 paid with 10.00 should leave 1.00 in change.
+
+**Product database.** Insert a fictional product with a distinctive code. Search for that code, use the full list to check the stored record and then delete the test product. Repeat the search to check that the row is gone. Keep this exercise separate from any catalog you want to retain.
+
+**Calculator.** Open the standalone calculator to check simple arithmetic independently of a sale. The checkout screen calculates its own totals.
+
+## Code map
+
+| File | Role |
+| --- | --- |
+| `CasherLoginActivity.kt` and `LoginBLL.kt` | Cashier sign-in screen and lookup logic |
+| `CashPageActivity.kt` | Product entry, running totals, change and bill output |
+| `CashPageBLL.kt` | Product lookup for the cash page |
+| `DatabaseActivity.kt` and `ProductAdapter.kt` | Product operations and list display |
+| `DBHelper.kt` | SQLite initialization and database access |
+| `CalculatorActivity.kt` | Calculator screen |
+
+## Receipt output and troubleshooting
+
+Printing writes a bill to the device’s Documents area. The implementation uses MediaStore on newer Android versions and a public Documents path on older versions. A physical receipt printer is unnecessary for this check.
+
+If the product lookup fails, first check whether the database screen can display seeded products. Editing the SQL asset does not automatically rebuild an existing database. To repeat first-run initialization, start a fresh emulator instance. Clearing application storage removes locally entered data.
+
+The seeded users are suitable for a local exercise. Avoid using real cashier credentials or customer information.
